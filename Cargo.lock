@@ -9,18 +9,18 @@ version = "0.1.0"
 [[package]]
 name = "ruffle_wstr"
 version = "0.8.0"
-source = "git+https://github.com/SuchAFuriousDeath/ruffle?rev=650d295f9afbfc25546c74e7e2f24387e52203d9#650d295f9afbfc25546c74e7e2f24387e52203d9"
+source = "git+https://github.com/ruffle-rs/ruffle?rev=af8e948fb5e1df29c8456f3b6f0bfdbd23e882b5#af8e948fb5e1df29c8456f3b6f0bfdbd23e882b5"
 
 [[package]]
 name = "ruffle_wstr"
 version = "0.8.0"
-source = "git+https://github.com/ruffle-rs/ruffle?rev=af8e948fb5e1df29c8456f3b6f0bfdbd23e882b5#af8e948fb5e1df29c8456f3b6f0bfdbd23e882b5"
+source = "git+https://github.com/SuchAFuriousDeath/ruffle?rev=f272b072aada733ea0961b9eeb926f5ea0094afb#f272b072aada733ea0961b9eeb926f5ea0094afb"
 
 [[package]]
 name = "wstr-with-buf-double-free"
 version = "0.1.0"
 dependencies = [
  "common",
- "ruffle_wstr 0.8.0 (git+https://github.com/SuchAFuriousDeath/ruffle?rev=650d295f9afbfc25546c74e7e2f24387e52203d9)",
  "ruffle_wstr 0.8.0 (git+https://github.com/ruffle-rs/ruffle?rev=af8e948fb5e1df29c8456f3b6f0bfdbd23e882b5)",
+ "ruffle_wstr 0.8.0 (git+https://github.com/SuchAFuriousDeath/ruffle?rev=f272b072aada733ea0961b9eeb926f5ea0094afb)",
 ]
