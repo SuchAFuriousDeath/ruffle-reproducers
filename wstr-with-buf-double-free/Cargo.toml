@@ -1,0 +1,13 @@
+[package]
+name = "wstr-with-buf-double-free"
+version = "0.1.0"
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+common = { path = "../common" }
+# Before the fix.
+wstr_buggy = { package = "ruffle_wstr", git = "https://github.com/ruffle-rs/ruffle", rev = "af8e948fb5e1df29c8456f3b6f0bfdbd23e882b5" }
+# With the fix.
+wstr_fixed = { package = "ruffle_wstr", git = "https://github.com/SuchAFuriousDeath/ruffle", rev = "715738796457e6a7aa6e1cecf6b740bb8437b8f7" }
