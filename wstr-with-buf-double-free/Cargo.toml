@@ -10,4 +10,4 @@ common = { path = "../common" }
 # Before the fix.
 wstr_buggy = { package = "ruffle_wstr", git = "https://github.com/ruffle-rs/ruffle", rev = "af8e948fb5e1df29c8456f3b6f0bfdbd23e882b5" }
 # With the fix.
-wstr_fixed = { package = "ruffle_wstr", git = "https://github.com/SuchAFuriousDeath/ruffle", rev = "715738796457e6a7aa6e1cecf6b740bb8437b8f7" }
+wstr_fixed = { package = "ruffle_wstr", git = "https://github.com/SuchAFuriousDeath/ruffle", rev = "650d295f9afbfc25546c74e7e2f24387e52203d9" }

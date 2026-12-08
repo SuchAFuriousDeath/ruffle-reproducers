@@ -48,7 +48,7 @@ fn main() {
     panic::set_hook(Box::new(|_| {}));
 
     let buggy = run!("buggy (ruffle-rs/ruffle@af8e948fb5)", wstr_buggy);
-    let fixed = run!("fixed (SuchAFuriousDeath/ruffle@7157387964)", wstr_fixed);
+    let fixed = run!("fixed (SuchAFuriousDeath/ruffle@650d295f9a)", wstr_fixed);
 
     let _ = panic::take_hook();
 

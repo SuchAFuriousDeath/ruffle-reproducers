@@ -12,7 +12,7 @@ The first build fetches the Ruffle repository, which takes a while.
 
 | Reproducer | Bug | Fix |
 |---|---|---|
-| [`wstr-with-buf-double-free`](wstr-with-buf-double-free/src/main.rs) | `WString::with_buf` frees the buffer twice when a string grows past `WStr::MAX_LEN` | TBD |
+| [`wstr-with-buf-double-free`](wstr-with-buf-double-free/src/main.rs) | `WString::with_buf` frees the buffer twice when a string grows past `WStr::MAX_LEN` | [ruffle#25546](https://github.com/ruffle-rs/ruffle/pull/25546) |
 
 ## License
 
